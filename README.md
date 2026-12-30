@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0303-range-sum-query-immutable](https://github.com/DSAwithDV/75adtleetcodechallenge/tree/master/0303-range-sum-query-immutable) |
 | [0435-non-overlapping-intervals](https://github.com/DSAwithDV/75adtleetcodechallenge/tree/master/0435-non-overlapping-intervals) |
 | [0496-next-greater-element-i](https://github.com/DSAwithDV/75adtleetcodechallenge/tree/master/0496-next-greater-element-i) |
+| [0704-binary-search](https://github.com/DSAwithDV/75adtleetcodechallenge/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/DSAwithDV/75adtleetcodechallenge/tree/master/0724-find-pivot-index) |
 | [0729-my-calendar-i](https://github.com/DSAwithDV/75adtleetcodechallenge/tree/master/0729-my-calendar-i) |
 | [0731-my-calendar-ii](https://github.com/DSAwithDV/75adtleetcodechallenge/tree/master/0731-my-calendar-ii) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/DSAwithDV/75adtleetcodechallenge/tree/master/0033-search-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/DSAwithDV/75adtleetcodechallenge/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0704-binary-search](https://github.com/DSAwithDV/75adtleetcodechallenge/tree/master/0704-binary-search) |
 | [0729-my-calendar-i](https://github.com/DSAwithDV/75adtleetcodechallenge/tree/master/0729-my-calendar-i) |
 | [0731-my-calendar-ii](https://github.com/DSAwithDV/75adtleetcodechallenge/tree/master/0731-my-calendar-ii) |
 ## Hash Table
